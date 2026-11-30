@@ -96,6 +96,15 @@ Issues and pull requests are welcome, especially if you can confirm whether a ZT
 ZT706 or an Android phone works. Open an [issue](https://github.com/Fyfar/multimeter-live/issues)
 or send a PR.
 
+## Support
+
+Multimeter·Live is free and will stay free. I build it in my spare time, on my own meter. If
+it saved you some time at the bench, or you just want to say thanks, you can buy me a coffee
+on Ko-fi. It's entirely optional and unlocks nothing; a bug report or a test on another meter
+helps too.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H6D42BEPYV)
+
 ## License
 
 [MIT](./LICENSE)
