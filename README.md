@@ -103,7 +103,7 @@ it saved you some time at the bench, or you just want to say thanks, you can buy
 on Ko-fi. It's entirely optional and unlocks nothing; a bug report or a test on another meter
 helps too.
 
-[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H6D42BEPYV)
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/fyfar)
 
 ## License
 
